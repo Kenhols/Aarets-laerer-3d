@@ -1,0 +1,13 @@
+{
+  "name": "aarets-laerer-3d-multiplayer",
+  "version": "1.0.0",
+  "description": "Online multiplayer udgave af The GAME - Årets Lærer (3D Edition)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.5"
+  }
+}
